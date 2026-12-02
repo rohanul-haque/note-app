@@ -6,6 +6,7 @@ import connectDB from "./config/db.js";
 import routes from "./routes/route.js";
 
 const app = express();
+app.set("trust proxy", 1);
 
 app.use(
   cors({
