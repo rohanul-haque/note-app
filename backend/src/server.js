@@ -10,7 +10,10 @@ const app = express();
 app.use(
   cors({
     methods: ["GET", "POST", "PATCH", "DELETE"],
-    origin: ["http://localhost:5173"],
+    origin: [
+      "http://localhost:5173",
+      "https://note-app-eight-phi-12.vercel.app",
+    ],
     credentials: true,
   }),
 );
