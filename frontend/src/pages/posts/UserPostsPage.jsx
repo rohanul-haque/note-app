@@ -5,7 +5,6 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { getUserPosts } from "@/services/postService";
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
-k
 export function UserPostsPage() {
   const { id } = useParams();
   const [userData, setUserData] = useState(null);
