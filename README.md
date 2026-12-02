@@ -41,6 +41,11 @@ A full-stack **Secure Note-Taking Application** built with **Node.js, Express, M
 
 ## API Endpoints (`/api/v1`)
 
+### Health
+| Method | Endpoint | Access | Description |
+| --- | --- | --- | --- |
+| `GET` | `/` | Public | Health check returning `success`, `message`, and `timestamp` |
+
 ### Authentication
 
 | Method | Endpoint                | Access        | Description                          |
@@ -90,8 +95,8 @@ A full-stack **Secure Note-Taking Application** built with **Node.js, Express, M
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repo-url>
-cd Backend-Interview-Task
+git clone https://github.com/rohanul-haque/note-app.git
+cd note-app
 ```
 
 ### 2. Backend Setup
